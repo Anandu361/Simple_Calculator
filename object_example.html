@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Object Example</title>
+</head>
+<body>
+	<p id="demo"></p>
+	<script>
+		function personDetails() {
+			let person = {
+				name : "Anandu",
+				age : 22,
+				city : "TVM",
+				introduce : function() { return "Hi, I am " + this.name + " from " + this.city; }
+			}
+			document.getElementById('demo').innerHTML = person.introduce();
+		}
+		personDetails();
+	</script>
+
+</body>
+</html>

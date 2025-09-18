@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pattern Test</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-gray-100 dark:bg-gray-900">
+
+  <!-- Container grid -->
+  <div class="grid grid-cols-4 min-h-screen">
+    
+    <!-- Your striped pattern block -->
+    <div 
+      class="row-span-full row-start-1 hidden border-x border-x-[--pattern-fg]
+      bg-[image:repeating-linear-gradient(315deg,_var(--pattern-fg)_0,_var(--pattern-fg)_1px,_transparent_0,_transparent_50%)]
+      bg-[size:10px_10px] bg-fixed
+      [--pattern-fg:var(--color-black)]/5
+      md:col-start-3 md:block
+      dark:[--pattern-fg:var(--color-white)]/10">
+    </div>
+
+    <!-- Some filler content so you can scroll -->
+    <div class="col-span-4 p-10 space-y-10">
+      <h1 class="text-2xl font-bold">Scroll to see the fixed background pattern</h1>
+      <p class="max-w-xl">Resize the window below 768px → the striped column disappears (hidden by default).
+      On larger screens → it appears in column 3, spanning the full grid height with faint diagonal stripes.
+      In dark mode, the stripes turn white with more opacity.</p>
+
+      <div class="h-[150vh] bg-gradient-to-b from-transparent to-gray-200 dark:to-gray-800"></div>
+    </div>
+  </div>
+
+</body>
+</html>

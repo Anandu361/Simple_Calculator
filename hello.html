@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>JS Function</title>
+    <script>
+        function date() {
+            document.getElementById('demo').innerHTML = Date();
+        }
+
+        function eligible() {
+            var x = 15;
+            var eli = (x<18) ? "Eligible" : "Not Eligible";
+            document.getElementById("demo2").innerHTML = eli;
+        }
+    </script>
+</head>
+<body>
+    <h3>Date</h3>
+    <button onclick="date()">Today's date is:</button>
+    <p id="demo"></p>
+    <button onclick="eligible()">Check Eligibility</button>
+    <p id="demo2"></p>
+</body>
+</html>

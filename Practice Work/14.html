@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Prime in interval</title>
+</head>
+<body>
+	<script>
+		const ll = parseInt(prompt("Lower limit."));
+		const hl = parseInt(prompt("Higer limit."));
+
+		let i,j;
+		for(i = ll; i <= hl; i++){
+			let flag = 0;
+			for(j = 2; j <= i / 2; j++){
+				if(i % j === 0){
+					flag = 1;
+					break;
+				}
+			}
+			if(flag === 0){
+			document.write(i);
+		}
+		}
+		
+	</script>
+</body>
+</html>
